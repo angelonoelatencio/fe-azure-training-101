@@ -16,9 +16,9 @@ function App() {
           <img src={viteLogo} className="vite" alt="Vite logo" />
         </div>
         <div>
-          <h1>Get started</h1>
+          <h1>Get started Noel</h1>
           <p>
-            Edit <code>src/App.tsx</code> and save to test <code>HMR</code>
+            This is the version 1 of the Vite + React + TypeScript + TailwindCSS template. It is an opinionated template that includes a lot of features and best practices. It is a great starting point for your next project.
           </p>
         </div>
         <button
